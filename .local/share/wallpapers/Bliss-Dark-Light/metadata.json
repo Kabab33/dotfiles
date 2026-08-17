@@ -1,0 +1,14 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "kabab33.nl",
+                "Name": "don't"
+            }
+        ],
+        "Id": "Bliss-Dark-Light",
+        "License": "CC-0",
+        "Name": "Bliss-Dark-Light",
+         "Name[x-test]": "xxBliss-Dark-Lightxx"
+    }
+}
