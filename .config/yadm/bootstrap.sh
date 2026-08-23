@@ -50,7 +50,16 @@ if command yay --version &>/dev/null; then
     extra/code \
     extra/nim \
     extra/iotas \
-    extra/micro
+    extra/micro \
+    extra/brasero \
+    extra/isoimagewriter \
+    extra/dvd+rw-tools \
+    extra/modrinth-app \
+    multilib/steam \
+    extra/thunderbird \
+    extra/discord \
+    extra/vlc-plugins-all
+    
 else
   echo "Yay niet gevonden :("
   echo "Dus ik ga yay installeren :)"
