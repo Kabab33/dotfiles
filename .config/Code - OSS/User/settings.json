@@ -30,5 +30,8 @@
     "git.autofetch": true,
     "git.enableSmartCommit": true,
     "git.confirmSync": false,
-    "workbench.colorTheme": "Catppuccin Mocha"
+    "workbench.colorTheme": "Catppuccin Mocha",
+    "hackatime.unknownProjectPrompt.dismissedProjects": [
+        "/home/koen/Codin/TuxBot"
+    ]
 }
