@@ -32,6 +32,9 @@
     "git.confirmSync": false,
     "workbench.colorTheme": "Catppuccin Mocha",
     "hackatime.unknownProjectPrompt.dismissedProjects": [
-        "/home/koen/Codin/TuxBot"
+        "/home/koen/Codin/TuxBot",
+        "/home/koen/Codin/magisterIcal",
+        "/home/koen/Codin/conv",
+        "/run/media/koen/New Volume/root certificates"
     ]
 }

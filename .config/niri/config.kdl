@@ -106,9 +106,14 @@ output "DP-1" {
     position x=1920 y=0
 }
 
+output "HDMI-A-1" {
+	position x=0 y=0
+}
+
+
 output "DVI-D-1" {
     // Uncomment this line to disable this output.
-    // off
+    off
 
     // Resolution and, optionally, refresh rate of the output.
     // The format is "<width>x<height>" or "<width>x<height>@<refresh rate>".
@@ -443,21 +448,6 @@ layer-rule {
 
 binds {
 
-    // Core Noctalia binds
-    Mod+Space { spawn-sh "noctalia msg panel-toggle launcher"; }
-    Mod+S { spawn-sh "noctalia msg panel-toggle control-center"; }
-    Mod+Comma { spawn-sh "noctalia msg settings-toggle"; }
-    Alt+Tab { spawn-sh "noctalia msg window-switcher"; }
-    // Niri has a built-in window switcher you might want to try it to see which one you prefer.
-
-    // Audio & Brightness
-    XF86AudioRaiseVolume { spawn-sh "noctalia msg volume-up"; }
-    XF86AudioLowerVolume { spawn-sh "noctalia msg volume-down"; }
-    XF86AudioMute { spawn-sh "noctalia msg volume-mute"; }
-    XF86MonBrightnessUp { spawn-sh "noctalia msg brightness-up"; }
-    XF86MonBrightnessDown { spawn-sh "noctalia msg brightness-down"; }
-
-
     // Keys consist of modifiers separated by + signs, followed by an XKB key name
     // in the end. To find an XKB name for a particular key, you may use a program
     // like wev.
@@ -742,3 +732,9 @@ binds {
 }
 
 include "noctalia.kdl"
+
+
+cursor {
+	xcursor-theme "miku-cursor-linux"
+	xcursor-size 32
+}
