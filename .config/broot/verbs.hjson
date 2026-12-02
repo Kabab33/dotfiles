@@ -67,6 +67,12 @@ verbs: [
     leave_broot: false
     }
     {
+    ivocation: no_video_play
+    shortcut: nvplay
+    execution: "mpv --no-video {file}"
+    leave_broot: false
+    }
+    {
     invocation: carbonyl {url}
     shortcut: cl
     execution: "carbonyl {url}"
